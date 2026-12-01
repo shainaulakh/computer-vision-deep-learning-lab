@@ -1,0 +1,21 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+# Data and model artifacts
+data/
+datasets/
+models/
+checkpoints/
+*.keras
+*.h5
+*.ckpt
+# Local files
+.DS_Store
+Thumbs.db
+.vscode/
+kaggle.json
